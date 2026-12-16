@@ -1,10 +1,10 @@
-# Objetivos específicos · Río Elqui / Vicuña
+﻿# Objetivos específicos · Río Elqui / Vicuña
 
-Página web (`index.html`) con los ocho objetivos específicos del estudio geomático del tramo urbano del río Elqui entre los puentes de Vicuña. Reemplaza al video: fondo blanco (convive con diapositivas blancas), miniaturas animadas e interactivas y música ambiental suave.
+Lámina interactiva (`index.html`) que explica de una vez los ocho objetivos específicos del estudio geomático del tramo urbano del río Elqui: título, logo INACAP, 8 miniaturas en grilla 4×2 con su objetivo, fondo blanco para convivir con diapositivas blancas, y música ambiental suave. `recorrido.html` es la vista detallada, un objetivo a la vez.
 
 ## Uso
 - Abrir `index.html` (doble clic) o publicar la carpeta con GitHub Pages.
-- **Iniciar presentación**: recorrido automático a pantalla completa con música.
+- Pasar el cursor sobre una miniatura la anima; clic la amplía. **Recorrer los 8 objetivos** los destaca uno tras otro con música.
 - Enlace directo a un objetivo: `index.html#4` (útil para incrustar o enlazar desde una PPT).
 
 | Tecla | Acción |
@@ -23,3 +23,4 @@ No incluye música de películas: el repositorio no distribuye material con dere
 
 ## Estructura
 `index.html` · `assets/` (estilos, datos, música, lógica) · `img/` (miniaturas fijas y río) · `video/` (animaciones canvas de cada miniatura).
+

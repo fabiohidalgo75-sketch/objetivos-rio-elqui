@@ -37,3 +37,14 @@ window.OBJETIVOS = [
       ["Presupuesto", "Costos del servicio", "oro"]
     ], dur: 7 }
 ];
+
+window.FORMAL = [
+ "Recopilar y analizar antecedentes cartográficos, geodésicos, territoriales e hidrometeorológicos.",
+ "Delimitar y caracterizar el tramo urbano entre puentes.",
+ "Establecer y ejecutar el control geodésico mediante GNSS diferencial.",
+ "Ejecutar el levantamiento aerofotogramétrico UAV del tramo.",
+ "Procesar y evaluar productos: ortomosaico, MDT, relieve, perfiles y cartografía.",
+ "Analizar variaciones del cauce y coberturas con PlanetScope y Sentinel-1.",
+ "Integrar resultados y desarrollar el diagnóstico territorial para SECPLAN.",
+ "Desarrollar la evaluación técnico-económica del servicio profesional."
+];
