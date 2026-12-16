@@ -50,11 +50,7 @@
 <div class="velo" id="velo" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="m-tit">
     <button class="cerrar" id="m-cerrar" type="button" aria-label="Cerrar">×</button>
-    <div class="m-visor" id="m-visor">
-      <img id="m-img" alt="">
-      <iframe id="m-anim" title="Animación del objetivo" scrolling="no" tabindex="-1"></iframe>
-      <div class="propio" id="m-propio" hidden></div>
-    </div>
+    <div class="m-visor" id="m-visor" role="img" aria-label="Ícono animado del objetivo"></div>
     <div class="m-txt">
       <p class="m-num" id="m-num"></p>
       <h2 id="m-tit"></h2>
@@ -72,6 +68,7 @@
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
 
 <script src="assets/datos.js"></script>
+<script src="assets/iconos.js"></script>
 <script src="assets/musica.js"></script>
 <script src="assets/lamina.js"></script>
 </body>
